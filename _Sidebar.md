@@ -4,3 +4,4 @@
 * [[Home]]
 * [Three Charts](https://github.com/the-engine-room/Malawi-Replication/wiki/Three-Charts)
 * [Second Morning Exercise](https://github.com/the-engine-room/Malawi-Replication/wiki/Second-Morning-Exercise)
+* [UI UX Designs and Notes](https://github.com/the-engine-room/Malawi-Replication/wiki/UI-UX-Designs-and-Notes)
