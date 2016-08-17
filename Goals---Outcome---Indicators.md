@@ -1,0 +1,9 @@
+- Goal: Malawi EI data is accessible and easily understandable to inform citizens and drive change for responsible natural resource governance
+- Expected outcome:
+    - Improved access to EI data
+    - Improved understanding of EI data
+    - Improved evidence-based advocacy
+    - Indicators:
+        - Number of hits, number of clicks on links/downloads
+        - Frequency of uploads on website
+        - Number of reports/articles citing website - number of articles based on info from website - frequency of user comments/feedback
