@@ -1,1 +1,1 @@
-Project and Wiki currently under development. Check the sidebar for pages of notes from conversations and exercises. 
+Migodi Yathu is an online platform that seeks to make extractive industries data in Malawi accessible and easily understandable to various stakeholders. The goal of this platform is to enable the optimal use of natural resource governance data within natural resource governance programming.
